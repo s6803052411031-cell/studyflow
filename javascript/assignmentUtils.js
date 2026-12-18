@@ -36,11 +36,9 @@ export function getCompletedPercentage(assignments) {
   const completed = assignments.filter(
     (assignment) => assignment.status === "Completed"
   );
-
   if (assignments.length === 0) {
     return 0;
   }
-
   return (completed.length / assignments.length) * 100;
 }
 
