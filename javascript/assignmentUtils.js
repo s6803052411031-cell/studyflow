@@ -25,25 +25,20 @@ export function getStatistics(assignments) {
 }
 
 export function getHighPriorityAssignments(assignments) {
-  return assignments.filter((assignment) => assignment.priority === "High");
+  return assignments.filter((a) => a.priority === "High");
 }
 
 export function getAssignmentsByCourse(assignments, courseName) {
-  return assignments.filter((assignment) => assignment.course === courseName);
+  return assignments.filter((a) => a.course === courseName);
 }
 
 export function getCompletedPercentage(assignments) {
-  const completed = assignments.filter(
-    (assignment) => assignment.status === "Completed"
-  );
-  if (assignments.length === 0) {
-    return 0;
-  }
+  const completed = assignments.filter((a) => a.status === "Completed");
   return (completed.length / assignments.length) * 100;
 }
 
 export function searchAssignments(assignments, keyword) {
-  return assignments.filter((assignment) =>
-    assignment.title.toLowerCase().includes(keyword.toLowerCase())
+  return assignments.filter((a) =>
+    a.title.toLowerCase().includes(keyword.toLowerCase())
   );
 }
