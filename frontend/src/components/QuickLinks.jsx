@@ -6,7 +6,7 @@ function QuickLinks() {
       <div className="quick-links">
         <a href="#">My Courses</a>
         <a href="#">Assignment Calendar</a>
-        <a href="#">Kittikavin Sujaritworakul</a>
+        <a href="#">Nannapas Kotcha</a>
       </div>
     </section>
   );
